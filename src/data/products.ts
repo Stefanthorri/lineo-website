@@ -32,7 +32,7 @@ export const products: Product[] = [
   },
   {
     id: "cleaning-wipes",
-    name: "Lineo Travel Wipes",
+    name: "Lineo Cleaning Wipes",
     tagline: "Clean liners, anywhere.",
     price: 12,
     images: [wipesImg],
